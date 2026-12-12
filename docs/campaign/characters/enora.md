@@ -67,7 +67,7 @@ Dans [scenario-correction-suspendue.md](file:///c:/Users/gilma/Documents/GitHub/
 * **Dilemme :** Épargner Eulalie Mercier (une ancienne institutrice désespérée manipulée par les Sinclairs) pour préserver le statu quo de la ville, ou exiger son exécution pour assouvir sa rancœur ?
 
 ### Piste 2 : La Tentation des Relieurs (Cercle Goétique)
-Dans [scenario-envaine-suite.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-envaine-suite.md#2-les-relieurs-le-cercle-gotique), la cabale des Goétiens (Valère, Mathilde l'Aiguille, Bastien, Maître Gédéon) approche Enora à la Volière de Verre.
+Dans [scenario-envaine-suite.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-envaine-suite.md#2-les-relieurs-le-cercle-gotique), la cabale des Goétiens (Vernon, Mathilde l'Aiguille, Bastien, Maître Gédéon) approche Enora à la Volière de Verre.
 * **Levier MJ :** Les Relieurs reconnaissent son statut de Résonnatrice rare. Ils lui proposent une méthode occulte pour manipuler l'Aestus sans consumer sa propre vitalité, en échange de son aide pour capturer le Démon Sans Visage.
 * **Confrontation :** Enora est-elle prête à s'allier à des sorciers pratiquant les sacrifices de sang pour ne plus être à la merci de Zacharias et du Réseau ?
 

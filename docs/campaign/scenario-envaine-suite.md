@@ -68,15 +68,15 @@ Vivienne Chabot s'est bien gardée d'agir directement. En tant que "rabatteuse",
 Le contact s'établit avec une prudence extrême : un gamin des rues glisse un jeton de laiton frappé d'une cage ouverte dans la main d'Enora, avec pour seule consigne verbale : *"La Volière de Verre, demain à midi, si vous voulez comprendre ce que vous avez relâché."*
 
 *   **Le Lieu de Rencontre :** La *Volière de Verre* est une immense serre située dans le Parc des Négociants, un quartier bourgeois. C'est un lieu bruyant (les cris de centaines d'oiseaux exotiques masquent les conversations) et dégagé (impossible d'être écouté de loin ou pris en embuscade).
-*   **L'Intermédiaire (Valère) :** Enora est d'abord jaugée de loin. Puis, **Valère**, un homme d'une quarantaine d'années à l'allure de riche antiquaire, l'aborde. Il ne lui donne ni son nom, ni de grandes promesses. Il est là pour vérifier une chose : Enora a-t-elle vraiment un lien avec l'entité spirituelle massive qui s'est matérialisée récemment ?
-*   **L'Échange :** Valère lâche quelques miettes de savoir pour l'appâter. Il lui explique brièvement que la Goétie fonctionne en deux temps : *l'affaiblissement du voile* (généralement par la projection d'une émotion extrême, d'une souffrance, ou plus brutalement, par un sacrifice qui déchire le voile au moment de la mort) et *la coercition* (la volonté du Lieur imposant sa loi à l'esprit pour le tirer ou l'asservir). 
+*   **L'Intermédiaire (Vernon) :** Enora est d'abord jaugée de loin. Puis, **Vernon**, un homme d'une quarantaine d'années à l'allure de riche antiquaire, l'aborde. Il ne lui donne ni son nom, ni de grandes promesses. Il est là pour vérifier une chose : Enora a-t-elle vraiment un lien avec l'entité spirituelle massive qui s'est matérialisée récemment ?
+*   **L'Échange :** Vernon lâche quelques miettes de savoir pour l'appâter. Il lui explique brièvement que la Goétie fonctionne en deux temps : *l'affaiblissement du voile* (généralement par la projection d'une émotion extrême, d'une souffrance, ou plus brutalement, par un sacrifice qui déchire le voile au moment de la mort) et *la coercition* (la volonté du Lieur imposant sa loi à l'esprit pour le tirer ou l'asservir). 
 Il offre à Enora un savoir plus profond (peut-être une technique pour que son Aestus ne la consume pas) si elle leur livre des informations sur le démon, sa nature, et idéalement, son repaire. 
 
 ### 2.2 Les Quatre Figures du Cercle
 
-Si Enora convainc Valère, elle découvre, au fil du scénario ou par déduction, l'existence de cette cabale goétique, composée de quatre figures clés :
+Si Enora convainc Vernon, elle découvre, au fil du scénario ou par déduction, l'existence de cette cabale goétique, composée de quatre figures clés :
 
-1.  **Valère (Le Guetteur) :** Celui qui évalue, recrute et protège le cercle en s'assurant qu'aucun inquisiteur n'est sur leurs traces.
+1.  **Vernon (Le Guetteur) :** Celui qui évalue, recrute et protège le cercle en s'assurant qu'aucun inquisiteur n'est sur leurs traces.
 2.  **Mathilde "L'Aiguille" (L'Ouvreuse) :** Son rôle est d'affaiblir le voile. Elle pratique l'automutilation ou le sacrifice rituel localisé. Elle canalise la souffrance pure (la sienne ou celle des autres) comme un scalpel pour fendre la séparation entre les mondes.
 3.  **Bastien (Le Faussaire) :** Il forge les réceptacles. Il travaille des matériaux denses (le plomb, l'os, certaines argiles) et y grave des sceaux d'entrave. Sans ses contenants, les esprits tirés par le cercle se dissiperaient.
 4.  **Maître Gédéon (Le Lieur) :** Le cerveau et la volonté du groupe. Un homme physiquement diminué, peut-être aveugle, mais dont l'esprit et la volonté sont d'une force terrifiante, capables de briser la résistance d'une entité et de l'asservir.
@@ -85,7 +85,7 @@ Si Enora convainc Valère, elle découvre, au fil du scénario ou par déduction
 
 L'intérêt des Relieurs pour un démon capable d'altérer les mémoires et les identités est absolu (un outil parfait pour s'effacer des registres de l'Inquisition). 
 
-Si Enora valide le marché et confirme la piste du démon, Valère donne l'ordre de la faire suivre discrètement. 
+Si Enora valide le marché et confirme la piste du démon, Vernon donne l'ordre de la faire suivre discrètement. 
 **Impact sur l'Acte 1 (Scène 1.5) :** Les Relieurs peuvent surgir lors du climax dans le Théâtre des Chimères. 
 *   Alors que le groupe affronte le démon, Mathilde s'infiltre et égorge un animal (ou un vagabond capturé) dans un coin de la pièce, fendant violemment le voile par l'onde de choc de la mort.
 *   Cette déchirure déstabilise le démon et Léomire (rendant le combat chaotique).
@@ -94,51 +94,6 @@ Si Enora valide le marché et confirme la piste du démon, Valère donne l'ordre
 
 ---
 
-## 3. L'Infiltration de la Bastide Naine
+## 3. Suite : L'Infiltration de la Bastide Naine
 
-Grâce à leur accord avec le Gouverneur Estraquin lors de la séance précédente, les personnages ont des laissez-passer de "consultants" pour le quartier administratif, et Pauléon a repéré le tunnel de service (livraisons) et la poterne des coursiers. L'objectif est de trouver les relevés géologiques nains concernant l'Adamantine.
-
-### 3.1 L'Élaboration du Plan (Le Briefing)
-
-Zaccharias (Le Fou) et Leschères réunissent le groupe. L'objectif est clair : entrer, trouver la section cartographique, copier ou voler les plaques de relevés, et ressortir. Zaccharias insiste sur un point crucial : **aucun Nain ne doit être tué**, sinon le Cadran mettra la ville à feu et à sang. Le groupe doit passer inaperçu ou utiliser des moyens non létaux.
-
-### 3.2 Obstacle 1 : Le Franchissement du Périmètre
-
-Le tunnel de service (pour la livraison de charbon et de vivres) est le point d'entrée le plus discret, mais il est gardé par un factionnaire Nain intraitable et un auxiliaire humain. Les chariots y passent trois fois par jour et sont systématiquement fouillés.
-
-*   **Le défi :** Passer sans éveiller les soupçons ni recourir à la violence létale.
-*   **Mise en valeur des PJ :** 
-    *   *L'usurpation (Léomire) :* Léomire peut prendre le visage d'un des livreurs habituels de charbon (après l'avoir intercepté ou soudoyé en amont).
-    *   *La dissimulation (Pauléon) :* Pauléon peut manipuler les ombres du tunnel pour aveugler temporairement les gardes ou permettre aux autres membres du groupe de se glisser derrière le chariot pendant l'inspection.
-
-### 3.3 Obstacle 2 : L'Accès à l'Ancien Couvent (Les Archives)
-
-Une fois dans l'enceinte de la Bastide, le groupe découvre que les Nains n'ont pas construit de coffre-fort souterrain, mais ont réquisitionné l'ancien Couvent des Rédemptrices. Ce bâtiment en pierre, sec et surélevé, est idéal pour la conservation de documents papier, carnets et cartes. La salle des archives se trouve dans l'ancienne grande nef du couvent.
-
-*   **Le défi :** Les fenêtres (les anciens vitraux) ont été murées ou barricadées par de lourdes grilles en fer. L'accès principal est une double-porte en chêne massif renforcée d'acier, dotée d'une serrure mécanique naine extrêmement complexe. Surtout, la porte est scellée chaque soir par un cachet de cire officiel. La clé unique est conservée par le préposé aux archives (un quartier-maître nain), qui dort dans un petit corps de garde adjacent.
-*   **Mise en valeur des PJ :**
-    *   *Le Vol (Léomire / Pauléon) :* Léomire peut prendre les traits d'un officier supérieur pour réclamer la clé au préposé (s'il le réveille), ou Pauléon peut utiliser les ombres pour s'infiltrer dans la chambre du préposé endormi et dérober la clé (avec le défi de la remettre en place ensuite).
-    *   *Le Solvant et la Cire (Thaddeus) :* Pour ne pas briser le sceau de cire officiel (ce qui donnerait l'alerte dès le lendemain matin), Thaddeus peut utiliser une préparation alchimique ou une chauffe très locale pour ramollir la cire sans en altérer l'empreinte, permettant de retirer le fil, d'ouvrir la porte et de la resceller parfaitement en sortant.
-
-### 3.4 Obstacle 3 : La Fouille et les Patrouilles
-
-À l'intérieur, la nef est un dédale étouffant de hautes armoires en bois, de classeurs et de tables à cartes empilées de registres militaires reliés en cuir.
-
-*   **Le défi :** Le bâtiment est protégé par la rigueur militaire. Une patrouille de deux gardes nains, armés de fusils à baïonnette et de lanternes sourdes, effectue une ronde à travers les allées toutes les 15 minutes. De plus, il faut trouver les rapports géologiques (des carnets spécifiques et des cartes) dans l'obscurité totale sans éveiller l'attention, et en comprenant le système de classement militaire nain.
-*   **Mise en valeur des PJ :**
-    *   *L'Éclairage clandestin (Oscar) :* Oscar peut utiliser sa pyromancie avec une maîtrise totale pour générer une minuscule lueur au bout de son doigt, sans chaleur et sans fumée, juste suffisante pour lire les étiquettes des classeurs sans être repéré de loin.
-    *   *L'Esquive et l'Anticipation (Jean / Pauléon) :* Jean, grâce à sa formation martiale et ses sens aiguisés, peut traquer la patrouille au moindre bruit de botte et guider le groupe dans les angles morts des armoires. Pauléon peut étirer les zones d'ombres pour cacher le groupe lorsque la lumière des lanternes des gardes balaie leur allée.
-
-### 3.5 La Conclusion et l'Épilogue
-
-Les personnages finissent par trouver les carnets de prospection géologique et les cartes. La traduction (ou l'interprétation des symboles) révèle une vérité qui va orienter la suite de la campagne :
-**Tous les gisements d'adamantine à l'intérieur de La Tranchée sont épuisés ou lourdement contrôlés par le Cadran.** 
-
-Cependant, deux gisements massifs et vierges sont répertoriés **à l'extérieur du Mur** :
-1.  L'un se trouve dans les **Terres Cendrées** (le territoire aride actuellement contrôlé par l'armée du Prince des Cendres et sa Wyverne).
-2.  L'autre se trouve profondément enfoui sous les ruines d'une ancienne cité perdue dans les montagnes lointaines.
-
-Cette découverte valide la nécessité pour le Réseau (et les PJ) d'organiser prochainement une expédition hors de la Tranchée.
-
-**L'Épée de Damoclès (Transition) :**
-Le lendemain matin, le préposé ou le Ranag Yoav vient inspecter les archives. Malgré toutes les précautions du groupe, le Nain, à l'œil exercé, remarque un détail infime (un document mal replacé d'un millimètre, une très légère décoloration de la cire du sceau due à l'alchimie, ou de la cendre microscopique d'Oscar). Il comprend immédiatement que la forteresse la plus sécurisée de la région a été infiltrée. Le scénario se termine sur Yoav mobilisant ses Nettoyeurs : la véritable traque impitoyable du Faisceau vient de commencer.
+L'opération d'infiltration de la Bastide Naine a été développée en un scénario à part entière : voir [scenario-bastide-naine.md](./scenario-bastide-naine.md).

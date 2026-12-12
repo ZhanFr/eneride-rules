@@ -68,7 +68,7 @@ Dans [scenario-envaine-events.md](file:///c:/Users/gilma/Documents/GitHub/enerid
 * **Quête personnelle :** L'ombre est-elle imprégnée d'une fraction résiduelle de l'Au-delà ou d'une âme sacrifiée lors du rituel de Grès ?
 
 ### Piste 2 : L'Infiltration de la Bastide Naine
-Dans [scenario-envaine-events.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-envaine-events.md#scène-3-lentretien-avec-le-gouverneur--le-jeu-du-cavalier) et [scenario-envaine-suite.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-envaine-suite.md#3-linfiltration-de-la-bastide-naine), Pauléon repère le tunnel de service du charbon et la poterne des coursiers pour dérober les cartes géologiques d'Adamantine.
+Dans [scenario-envaine-events.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-envaine-events.md#scène-3-lentretien-avec-le-gouverneur--le-jeu-du-cavalier) et [scenario-bastide-naine.md](file:///c:/Users/gilma/Documents/GitHub/eneride-rules/docs/campaign/scenario-bastide-naine.md), Pauléon repère le tunnel de service du charbon et la poterne des coursiers pour dérober les cartes géologiques d'Adamantine.
 * **Levier MJ :** C'est la grande mission d'infiltration solo ou en petit commando de Pauléon. Les Nains utilisent des pièges mécaniques et des chiens de chasse nains insensibles aux illusions.
 * **Dilemme :** Trouver les cartes d'Adamantine pour le Réseau, ou découvrir des archives naines secrètes révélant que le Faisceau prépare une purge générale de son propre quartier ?
 
